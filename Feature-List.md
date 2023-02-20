@@ -64,7 +64,7 @@ Once the form has been filled out and validated, the review can be read in two d
 
 The other place being the account/reviews page:
 
-![image](https://media.discordapp.net/attachments/533035859214073877/1077077163498541168/image.png?width=1440&height=581)
+![image](https://media.discordapp.net/attachments/533035859214073877/1077265587497078825/image.png?width=1440&height=487)
 
 ## D - Delete
 
