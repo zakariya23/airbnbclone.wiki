@@ -68,8 +68,7 @@ The other place being the account/reviews page:
 
 ## D - Delete
 
-A review can either be deleted directly from the spots page where it was posted, or from the accounts page.
-
+A review can be deleted directly from the spots page where it was posted.
 
 
 
